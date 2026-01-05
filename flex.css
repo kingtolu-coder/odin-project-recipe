@@ -1,0 +1,35 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+*{
+    border: 0;
+    margin: 0;
+    
+}
+body {
+  font-family: 'Roboto', sans-serif; /* Set the global font */
+}
+.full{
+    background-color: grey; 
+    height: 584px;
+    display: flex;
+    flex-direction: column; 
+    
+}
+.color{
+    background-color: white;
+    color: aqua;
+    padding-left: 10px;
+}
+.main{
+    background-color: #1F2937;
+    color: white;
+    padding-left: 10px;
+    font-weight: bold;
+}
+.special{}
+.font{
+    font-size: 48px;
+}
+.nothing{
+    flex: 2;
+}
